@@ -1,0 +1,1 @@
+# i have a .txt file, i have to read it and convert it to uppercase and print it
